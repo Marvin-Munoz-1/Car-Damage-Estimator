@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+publish/
+*.user
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+.env.local
+.env.*.local
+
+# IDEs
+.idea/
+.vs/
+.vscode/*
+!.vscode/extensions.json
+
+# OS
+.DS_Store
+Thumbs.db

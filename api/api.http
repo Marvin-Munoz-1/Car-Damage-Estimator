@@ -1,0 +1,12 @@
+@api = http://localhost:5080
+
+GET {{api}}/health
+
+### 
+GET {{api}}/api/vehicles
+
+###
+POST {{api}}/api/vehicles
+Content-Type: application/json
+
+{ "year": 2000, "make": "Honda", "model": "Civic", "vin": null }
